@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Chroma vector databases (binary, should be rebuilt locally)
+**/chroma_db*/
+**/chroma_*/
+
+# Large test data (videos, images, audio)
+**/test_data/**/*.mp4
+**/test_data/**/*.mov
+**/test_data/**/*.mkv
+**/test_data/**/*.avi
+**/test_data/**/*.wav
+**/test_data/**/*.jpg
+**/test_data/**/*.jpeg
+**/test_data/**/*.png
+**/test_data/**/*.webp
+**/test_data/**/*.bmp
+# OCR smoke images
+**/data/ocr_smoke*
+
+# Model weights and cached models (large binaries)
+**/paddlex_cache/
+**/ocr_home/
+*.pdiparams
+
+# Logs
+*.log
+
+# Temp scripts
+**/current_retrieve_probe.py
+**/reingest_exam_probe.py
+
+# Delivery copies & external repos
+handoff/
+external_nobulk/
+
+# Archives & large binaries
+*.zip
+*.ppt
+*.pptx
+
+# Claude internal
+.claude/
+.agents/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/

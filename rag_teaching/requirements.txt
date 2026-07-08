@@ -1,0 +1,36 @@
+# LangChain 核心
+langchain>=0.3
+langchain-community>=0.3
+langchain-openai>=0.2
+langchain-chroma>=0.1.4
+langchain-text-splitters>=0.3
+
+# API 服务与结构化响应
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.0
+
+# 测试
+pytest>=8.0
+
+# 本地 Embedding（bge 中文模型，含 torch，包比较大）
+langchain-huggingface>=0.1
+sentence-transformers>=3.0
+
+# 向量库
+chromadb>=0.5
+
+# 文档解析
+pypdf>=4.0          # PDF
+docx2txt>=0.8       # Word (.docx)
+pandas>=2.0         # Excel
+openpyxl>=3.1       # Excel (.xlsx 引擎)
+python-pptx>=0.6    # PowerPoint (.pptx)
+faster-whisper>=1.0 # 音频/视频转文字（本地语音识别，含 PyAV，无需单独装 ffmpeg）
+paddleocr>=3.7      # OCR for images and scanned PDFs
+paddlepaddle>=3.3   # PaddleOCR runtime, CPU version by default
+
+# 老格式自动转换（.ppt/.doc/.xls -> 新格式），二选一即可：
+# - Windows + 已装 Microsoft Office：装下面的 pywin32
+# - 或安装 LibreOffice（跨平台，免费），程序会自动调用，无需下面的包
+pywin32>=306 ; platform_system == "Windows"

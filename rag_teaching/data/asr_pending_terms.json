@@ -1,0 +1,100 @@
+{
+  "items": [
+    {
+      "original": "凉食产量",
+      "candidate": "粮食产量",
+      "count": 3,
+      "confidence": 0.86,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "乐乐课堂：初中化学九年级上册（合集）_P1_什么是化学.mp4"
+      ]
+    },
+    {
+      "original": "阿基米的原理",
+      "candidate": "阿基米德原理",
+      "count": 15,
+      "confidence": 0.9,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "乐乐课堂：中考复习初中力学最难点浮力.mp4"
+      ]
+    },
+    {
+      "original": "全寂寞",
+      "candidate": "全浸没",
+      "count": 3,
+      "confidence": 0.86,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "乐乐课堂：中考复习初中力学最难点浮力.mp4"
+      ]
+    },
+    {
+      "original": "妖物",
+      "candidate": "药物",
+      "count": 1,
+      "confidence": 0.86,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "乐乐课堂：初中化学九年级上册（合集）_P1_什么是化学.mp4"
+      ]
+    },
+    {
+      "original": "Cloud Code",
+      "candidate": "Claude Code",
+      "count": 1,
+      "confidence": 0.9,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "dda8d710-7a94-4039-978a-1b1967f1880b.mp4"
+      ]
+    },
+    {
+      "original": "Mandice",
+      "candidate": "Marvis",
+      "count": 2,
+      "confidence": 0.9,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "dda8d710-7a94-4039-978a-1b1967f1880b.mp4"
+      ]
+    },
+    {
+      "original": "AZN",
+      "candidate": "Agent",
+      "count": 1,
+      "confidence": 0.9,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "dda8d710-7a94-4039-978a-1b1967f1880b.mp4"
+      ]
+    },
+    {
+      "original": "PBT",
+      "candidate": "PPT",
+      "count": 1,
+      "confidence": 0.9,
+      "status": "pending_review",
+      "source": "profile_correction",
+      "reason": "applied_asr_normalization",
+      "examples": [
+        "dda8d710-7a94-4039-978a-1b1967f1880b.mp4"
+      ]
+    }
+  ]
+}

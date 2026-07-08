@@ -1,0 +1,92 @@
+{
+  "profiles": {
+    "physics_thermal": {
+      "triggers": ["物理", "热机", "热机效率", "热值", "完全燃烧", "汽油机", "柴油机", "蒸汽机", "内燃机"],
+      "protected_terms": [
+        "热机效率",
+        "热值",
+        "完全燃烧",
+        "有用功",
+        "燃料",
+        "蒸汽机",
+        "内燃机",
+        "汽油机",
+        "柴油机",
+        "能量损失"
+      ],
+      "corrections": [
+        {"term": "热值", "variants": ["热职"], "confidence": 0.92},
+        {"term": "蒸汽机", "variants": ["蒸机机"], "confidence": 0.92},
+        {"term": "汽油机", "variants": ["气油机"], "confidence": 0.92},
+        {"term": "柴油机", "variants": ["茶油机"], "confidence": 0.92}
+      ]
+    },
+    "physics_buoyancy": {
+      "triggers": ["物理", "力学", "浮力", "福利", "阿基米德", "浮沉", "轮船", "潜水艇"],
+      "protected_terms": [
+        "浮力",
+        "阿基米德原理",
+        "浮沉条件",
+        "竖直向上",
+        "液体密度",
+        "排开液体体积",
+        "排开液体重力",
+        "全浸没",
+        "漂浮",
+        "轮船",
+        "潜水艇",
+        "飞艇"
+      ],
+      "corrections": [
+        {"term": "浮力", "variants": ["福利"], "confidence": 0.91},
+        {"term": "阿基米德原理", "variants": ["阿基米的原理", "阿基米的原理"], "confidence": 0.9},
+        {"term": "浮沉条件", "variants": ["福尘条件"], "confidence": 0.9},
+        {"term": "竖直向上", "variants": ["数值向上"], "confidence": 0.88},
+        {"term": "全浸没", "variants": ["全寂寞"], "confidence": 0.86},
+        {"term": "排开液体体积", "variants": ["排开液体的体界"], "confidence": 0.86}
+      ]
+    },
+    "chemistry_intro": {
+      "triggers": ["化学", "华学", "话学", "物质", "组成", "结构", "性质", "化学变化"],
+      "protected_terms": [
+        "化学",
+        "物质",
+        "组成",
+        "结构",
+        "性质",
+        "变化规律",
+        "化学变化",
+        "物理变化",
+        "化肥",
+        "农药",
+        "药物",
+        "粮食产量",
+        "新能源",
+        "新材料"
+      ],
+      "corrections": [
+        {"term": "化学", "variants": ["华学", "话学"], "confidence": 0.92},
+        {"term": "性质", "variants": ["性知"], "confidence": 0.9},
+        {"term": "粮食产量", "variants": ["凉食产量", "两师产量"], "confidence": 0.86},
+        {"term": "药物", "variants": ["妖物"], "confidence": 0.86},
+        {"term": "化学变化", "variants": ["话学变化", "华学变化"], "confidence": 0.9}
+      ]
+    },
+    "ai_tools": {
+      "triggers": ["AI", "Agent", "MCP", "RAG", "LLM", "Embedding", "Chroma", "Claude", "飞书", "GitHub"],
+      "protected_terms": [
+        "Agent",
+        "MCP",
+        "Claude",
+        "Claude Code",
+        "RAG",
+        "LLM",
+        "Embedding",
+        "Chroma",
+        "飞书",
+        "GitHub"
+      ],
+      "corrections": []
+    }
+  }
+}

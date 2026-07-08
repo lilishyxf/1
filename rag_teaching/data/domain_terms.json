@@ -1,0 +1,43 @@
+{
+  "corrections": [
+    {
+      "term": "Agent",
+      "variants": ["AZN", "A Z N", "A-Z-N"]
+    },
+    {
+      "term": "Claude Code",
+      "variants": ["Cloth Code", "Cloud Code", "Claude编码"]
+    },
+    {
+      "term": "Claude",
+      "variants": ["Cloth", "Cloud"]
+    },
+    {
+      "term": "Marvis",
+      "variants": ["Mandice", "Manders", "Marways", "Marves", "Marveys"]
+    },
+    {
+      "term": "Windsurf",
+      "variants": ["Workbody Tree", "Wind Surf"]
+    },
+    {
+      "term": "PPT",
+      "variants": ["PBT"]
+    }
+  ],
+  "protected_terms": [
+    "Agent",
+    "Claude",
+    "Claude Code",
+    "Codex",
+    "Marvis",
+    "Transformer",
+    "RAG",
+    "LLM",
+    "Embedding",
+    "Chroma",
+    "Whisper",
+    "Windsurf",
+    "OpenAI"
+  ]
+}
